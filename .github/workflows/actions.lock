@@ -15,6 +15,7 @@ workflows:
     '.github/workflows/pr.yaml':
         - 'apify/actions@v1.6.1'
     '.github/workflows/publish.yaml':
+        - 'apify/actions@v1.15.0'
         - 'apify/actions@v1.5.0'
         - 'apify/actions@v1.9.0'
         - 'pypa/gh-action-pypi-publish@release/v1'
@@ -92,6 +93,11 @@ dependencies:
         repo_id: 1238646352
         uses:
             - 'actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd'
+    'apify/actions@v1.15.0':
+        ref: 'v1.15.0'
+        commit: 'sha1-fdcde7e606040a4668377b94402d43f37acd5b19'
+        owner_id: 24586296
+        repo_id: 1238646352
     'apify/actions@v1.5.0':
         ref: 'v1.5.0'
         commit: 'sha1-84e23d0f6f85dedfaae7ad5ef04f1b263d210551'
